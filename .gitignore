@@ -1,0 +1,56 @@
+# macOS and editor files
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+venv/
+.venv/
+env/
+ENV/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Logs and local Azure/Kudu deployment output
+*.log
+logs/
+backend/logs/
+LogFiles/
+deployments/
+
+# Build and package output
+build/
+dist/
+*.egg-info/
+*.zip
+
+# Local model/vector cache output
+backend/rag/vectorstore/
+
+# Large local data exports
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.sqlite
+*.db
+
+# Keep generated dependency directories out of Git
+node_modules/
